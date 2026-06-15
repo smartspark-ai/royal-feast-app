@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="hi" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>The Royal Feast | Best Luxury Dining Restaurant in Delhi</title>
+    <meta
+      name="title"
+      content="The Royal Feast | Luxury Dining & Authentic Indian Cuisine"
+    />
+    <meta
+      name="description"
+      content="The Royal Feast में अनुभव करें बेहतरीन स्वाद। दिल्ली का सबसे शानदार रेस्टोरेंट जहाँ आपको मिलेगी नवाबी बिरयानी, शाही पनीर और लाजवाब स्वाद। आज ही अपना टेबल बुक करें।"
+    />
+    <meta
+      name="keywords"
+      content="Best restaurant in Delhi, Luxury dining, North Indian food, Royal Feast, नवाबी बिरयानी, शाही पनीर, fine dining Delhi, top rated restaurant"
+    />
+    <meta name="author" content="The Royal Feast" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-link-here.netlify.app/" />
+    <meta
+      property="og:title"
+      content="The Royal Feast | स्वाद और परंपरा का संगम"
+    />
+    <meta
+      property="og:description"
+      content="अनुभव करें बेहतरीन भोजन का आनंद, जहाँ हर निवाला एक कहानी कहता है। बेहतरीन एम्बिएंस और शाही स्वाद।"
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000"
+    />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="The Royal Feast | Luxury Dining" />
+    <meta
+      property="twitter:description"
+      content="Book your table at Delhi's finest luxury restaurant. Taste the tradition."
+    />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .font-serif {
+        font-family: "Playfair Display", serif;
+      }
+      .sticky-nav {
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      #mobile-menu {
+        transition: transform 0.3s ease-in-out;
+        transform: translateX(100%);
+      }
+      #mobile-menu.active {
+        transform: translateX(0);
+      }
+    </style>
+  </head>
+
+  <body class="bg-stone-50 text-stone-900 overflow-x-hidden">
+    <nav
+      class="fixed w-full z-50 bg-white/90 border-b border-stone-200 sticky-nav h-20"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full">
+        <div class="flex justify-between items-center h-full">
+          <div
+            class="text-xl md:text-2xl font-serif font-bold tracking-tighter text-amber-800"
+          >
+            THE ROYAL FEAST
+          </div>
+
+          <div
+            class="hidden lg:flex space-x-8 font-medium text-xs uppercase tracking-[0.2em]"
+          >
+            <a href="#home" class="hover:text-amber-700 transition">Home</a>
+            <a href="#menu" class="hover:text-amber-700 transition">Menu</a>
+            <a href="#gallery" class="hover:text-amber-700 transition"
+              >Gallery</a
+            >
+            <a href="#contact" class="hover:text-amber-700 transition"
+              >Contact</a
+            >
+          </div>
+
+          <div class="flex items-center space-x-4">
+            <a
+              href="#contact"
+              class="hidden sm:block bg-amber-800 text-white px-5 py-2.5 rounded-sm hover:bg-amber-900 transition text-xs uppercase font-semibold"
+              >Book a Table</a
+            >
+            <button
+              id="menu-btn"
+              class="lg:hidden text-amber-800 focus:outline-none"
+              aria-label="Open Menu"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                ></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 z-[60] bg-white flex flex-col p-8 lg:hidden"
+    >
+      <button
+        id="close-btn"
+        class="self-end text-amber-800 mb-8"
+        aria-label="Close Menu"
+      >
+        <svg
+          class="w-10 h-10"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M6 18L18 6M6 6l12 12"
+          ></path>
+        </svg>
+      </button>
+      <div class="flex flex-col space-y-6 text-2xl font-serif text-amber-900">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#menu" class="mobile-link">Menu</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a
+          href="#contact"
+          class="bg-amber-800 text-white text-center py-4 text-sm font-sans font-bold uppercase mt-4"
+          >Book Now</a
+        >
+      </div>
+    </div>
+
+    <section
+      id="home"
+      class="relative h-[90vh] md:h-screen flex items-center justify-center text-center text-white"
+    >
+      <div class="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=2070"
+          class="w-full h-full object-cover brightness-[0.4]"
+          alt="Royal Feast Luxury Interior"
+        />
+      </div>
+      <div class="relative z-10 px-6">
+        <h1 class="text-4xl md:text-7xl font-serif mb-6 leading-tight">
+          स्वाद और परंपरा <br class="md:hidden" />
+          का संगम
+        </h1>
+        <p
+          class="text-base md:text-xl mb-10 max-w-2xl mx-auto font-light opacity-90"
+        >
+          अनुभव करें बेहतरीन भोजन का आनंद, जहाँ हर निवाला एक कहानी कहता है।
+        </p>
+        <a
+          href="#contact"
+          class="inline-block border-2 border-white px-8 py-4 hover:bg-white hover:text-stone-900 transition-all duration-300 uppercase tracking-widest font-bold text-sm md:text-base"
+          >अपना टेबल बुक करें</a
+        >
+      </div>
+    </section>
+
+    <section id="menu" class="py-20 md:py-32 max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-5xl font-serif mb-4">हमारा मेनू</h2>
+        <div class="w-20 h-1 bg-amber-800 mx-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-16 md:gap-12">
+        <div class="space-y-8">
+          <h3
+            class="text-2xl font-serif border-b-2 border-amber-800/20 pb-3 italic text-amber-800"
+          >
+            Starters
+          </h3>
+          <div class="space-y-8">
+            <div class="flex justify-between items-start">
+              <div class="pr-4">
+                <p class="font-bold text-lg">शाही पनीर टिक्का</p>
+                <p
+                  class="text-xs text-stone-500 mt-1 uppercase tracking-tighter"
+                >
+                  Grilled cottage cheese with spices
+                </p>
+              </div>
+              <span class="font-serif italic text-amber-900 font-bold"
+                >₹450</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="space-y-8">
+          <h3
+            class="text-2xl font-serif border-b-2 border-amber-800/20 pb-3 italic text-amber-800"
+          >
+            Main Course
+          </h3>
+          <div class="space-y-8">
+            <div class="flex justify-between items-start">
+              <div class="pr-4">
+                <p class="font-bold text-lg">नवाबी बिरयानी</p>
+                <p
+                  class="text-xs text-stone-500 mt-1 uppercase tracking-tighter"
+                >
+                  Aromatic basmati rice with saffron
+                </p>
+              </div>
+              <span class="font-serif italic text-amber-900 font-bold"
+                >₹750</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="space-y-8">
+          <h3
+            class="text-2xl font-serif border-b-2 border-amber-800/20 pb-3 italic text-amber-800"
+          >
+            Drinks
+          </h3>
+          <div class="space-y-8">
+            <div class="flex justify-between items-start">
+              <div class="pr-4">
+                <p class="font-bold text-lg">केसरिया लस्सी</p>
+                <p
+                  class="text-xs text-stone-500 mt-1 uppercase tracking-tighter"
+                >
+                  Sweet curd with saffron strands
+                </p>
+              </div>
+              <span class="font-serif italic text-amber-900 font-bold"
+                >₹250</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="py-20 bg-stone-200/50">
+      <div class="max-w-7xl mx-auto px-6 text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-serif">गैलरी</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 px-4">
+        <div class="h-72 overflow-hidden shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=500"
+            class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            alt="Authentic Food Dish 1"
+          />
+        </div>
+        <div class="h-72 overflow-hidden shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=500"
+            class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            alt="Authentic Food Dish 2"
+          />
+        </div>
+        <div class="h-72 overflow-hidden shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=500"
+            class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            alt="Restaurant Ambiance"
+          />
+        </div>
+        <div class="h-72 overflow-hidden shadow-lg">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=500"
+            class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            alt="Gourmet Meal"
+          />
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="bg-stone-900 text-stone-400 pt-20 pb-10 px-6">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-12 mb-16"
+      >
+        <div>
+          <h4
+            class="text-xl font-serif text-white mb-6 border-l-4 border-amber-800 pl-4"
+          >
+            संपर्क करें
+          </h4>
+          <address class="not-italic">
+            <p class="mb-4">123, रॉयल एवेन्यू, कनॉट प्लेस, नई दिल्ली</p>
+            <p class="mb-2 font-bold text-stone-200">
+              फ़ोन: <a href="tel:+919876543210">+91 1234567891</a>
+            </p>
+            <p>
+              Email:
+              <a href="mailto:info@theroyalfeast.com">info@theroyalfeast.com</a>
+            </p>
+          </address>
+        </div>
+        <div>
+          <h4
+            class="text-xl font-serif text-white mb-6 border-l-4 border-amber-800 pl-4"
+          >
+            समय
+          </h4>
+          <p class="mb-3">
+            सोमवार - शुक्रवार:<br /><span class="text-stone-200"
+              >12:00 PM - 11:00 PM</span
+            >
+          </p>
+          <p>
+            शनिवार - रविवार:<br /><span class="text-stone-200"
+              >11:00 AM - 12:00 AM</span
+            >
+          </p>
+        </div>
+        <div
+          class="h-64 md:h-full min-h-[200px] bg-stone-800 rounded-sm overflow-hidden border border-white/10"
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.921319363517!2d77.21595187611593!3d28.63210578411802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd314d108d81%3A0xc57956461a298818!2sConnaught%20Place%2C%20New%20Delhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+      <div
+        class="text-center border-t border-stone-800 pt-10 text-xs tracking-widest uppercase"
+      >
+        © 2026 The Royal Feast. सभी अधिकार सुरक्षित।
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const closeBtn = document.getElementById("close-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileLinks = document.querySelectorAll(".mobile-link");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.add("active");
+        document.body.style.overflow = "hidden";
+      });
+
+      const closeMenu = () => {
+        mobileMenu.classList.remove("active");
+        document.body.style.overflow = "auto";
+      };
+
+      closeBtn.addEventListener("click", closeMenu);
+      mobileLinks.forEach((link) => link.addEventListener("click", closeMenu));
+    </script>
+  </body>
+</html>
